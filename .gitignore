@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+.venv/
+venv/
+instance/
+orders.json
+*.log
+.DS_Store
+Thumbs.db
